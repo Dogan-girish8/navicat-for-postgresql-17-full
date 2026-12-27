@@ -62,3 +62,4 @@ Save the query editor layout to a profile, connect staging first, and give the p
 Navicat is a trademark of PremiumSoft CyberTech Ltd. PostgreSQL is a trademark of the PostgreSQL Global Development Group. This page describes one user's experience with the Windows desktop client and is not endorsed by either company.
 
 <!-- m:e0a5b86ce0 -->
+
